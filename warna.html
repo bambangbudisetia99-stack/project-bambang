@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<HTML>
+    <HEAD>
+        <TITLE>AMATIR</TITLE>
+    </TITLE>
+    <BODY>
+
+        <H1 ID="JUDUL">HALLO KAK BAMBANG!</H1>
+        <button onclick="ubahTeks()">ubah Teks</button>
+        <button onclick="ubahWarna()">ubah Warna</button>
+        <button onclick="sembunyikan()">Sembunyikan</button>
+        <button onclick="tampilkan()">Tampilkan</button>
+
+        <script>
+            function ubahTeks(){
+                document.getElementById("JUDUL").innerHTML ="Teks Berubah!";
+            }
+            function ubahWarna(){
+                document.getElementById("JUDUL").style.color = "red";
+            }
+             function sembunyikan() {
+                    document.getElementById("JUDUL").style.display = "none";
+                }
+                function tampilkan() {
+                    document.getElementById("JUDUL").style.display ="block";
+                }
+            
+            
+            </script>
+
+    </BODY>
+    </html>

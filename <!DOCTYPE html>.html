@@ -1,0 +1,83 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>kalkulator bambang</title>
+        <style>
+            body {background-color: #1a1a2e;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+
+            }
+            .kalkulator {
+                background-color: #16213e;
+                padding: 20px;
+                border-radius: 10px;
+            }
+        input {
+            width: 200px;
+            height: 40px;
+            font-size: 24px;
+            text-align: right;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }   
+         button {
+            width: 50px;
+            height: 50px;
+            font-size: 18px;
+            margin: 3px;
+            border-radius: 5px;
+            background-color: #0f3460;
+            color: white;
+            border: none;
+            cursor: pointer;
+
+         }
+         button.hover {
+            background-color: #e94560;
+         }
+         </style>
+    </head>
+    <body>
+        <div class="kalkulator">
+            <input type="text" id="layar" readonly>
+            <br>
+            <button onclick="tekan('7')">7</button>
+            <button onclick="tekan('8')">8</button>
+            <button onclick="tekan('9')">9</button>
+            <button onclick="tekan('+')">+</button>
+            <br>
+            <button onclick="tekan('4')">4</button>
+            <button onclick="tekan('5')">5</button>
+            <button onclick="tekan('6')">6</button>
+            <button onclick="tekan('-')">-</button>
+            <br>
+            <button onclick="tekan('1')">1</button>
+            <button onclick="tekan('2')">2</button>
+            <button onclick="tekan('3')">3</button>
+            <button onclick="tekan('*')">x</button>
+            <br>
+            <button onclick="tekan('0')">0</button>
+            <button onclick="hapus()">c</button>
+            <button onclick="hitung()">=</button>
+            <button onclick="tekan('/')">/</button>
+        </div>
+
+        <script> 
+        function tekan(angka) {
+            document.getElementById("layar").value +=angka;
+        }
+        function hapus() {
+            document.getElementById("layar").value ="";
+
+        }
+        function hitung() {
+            let hasil = eval(document.getElementById("layar").value);
+            document.getElementById("layar").value = hasil;
+
+        }
+        </script>
+    </body>
+</html>
